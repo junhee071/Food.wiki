@@ -1,6 +1,6 @@
 # My App Name
 Food related
-Users manually input name of food or take photo of receipt -> app returns expiration date of food
+Users manually input name of food or take photo of barcode -> app returns expiration date of food
 ​
 ## Audience
 Anyone with poor memory and eats food, in order to ensure their food does not expire. They can also s​
@@ -34,12 +34,12 @@ Camera view: take picture
 - task 1 - create UI for each storyboard
 - task 2 - create manual search feature -> pair to key in dictionary
 - task 3 - display name of food next to expiration date
-- task 4 - implement OCR to read receipt
+- task 4 - implement api to take photo of barcode on receipt
 
 ​
 ## Week 5 - Finish Features
 [List of tasks to complete the implementation of features]
-- task 1 - continue OCR
+- task 1 - continue barcode
 - task 2 - polish UI
 - task 3 - priority list for foods (if raisin bagel, only use "bagel")
 ​
